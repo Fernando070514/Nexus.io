@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Melodix</title>
+
+  <link rel="stylesheet" href="./css/inicial.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+  <!-- FontAwesome para ícones -->
+  <script src="https://kit.fontawesome.com/4b7e5c9a2a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Sidebar -->
+  <section class="sidebar">
+    <h2 class="logo">Melodix</h2>
+
+    <div class="fotoPerfil">
+
+      <div class="fotoPerfil">
+        <img src="./img/Shaocarneiro.jpg" alt="Seu Perfil">
+        <p>Seu Perfil</p>
+      </div>
+
+    </div>
+
+    <h3>Sua Biblioteca</h3>
+    <ul>
+      <li><i class="fa-solid fa-music"></i> Explorar</li>
+      <li><i class="fa-solid fa-heart"></i> Favoritos</li>
+      <li><i class="fa-solid fa-record-vinyl"></i> Biblioteca</li>
+      <li><i class="fa-solid fa-headphones"></i> Mais ouvidas</li>
+      <li><i class="fa-solid fa-user-group"></i> Mais curtidas</li>
+      <li><i class="fa-solid fa-headphones"></i> Músicas em alta</li>
+    </ul>
+
+    <div class="planos">
+      <div class="radio-container">
+        <input checked id="radio-free" name="radio" type="radio" />
+        <label for="radio-free">Premium</label>
+
+        <input id="radio-basic" name="radio" type="radio" />
+        <label for="radio-basic">Ajuda</label>
+
+        <input id="radio-premium" name="radio" type="radio" />
+        <label for="radio-premium">Configuração</label>
+
+        <div class="glider-container">
+          <div class="glider"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conteúdo principal -->
+  <main class="main">
+    <!-- Barra de pesquisa -->
+    <div class="top-bar">
+      <div class="input-Pesquisa">
+        <input type="text" class="styled_input_bar" placeholder=" " />
+        <label class="input-label" for="styled_input_bar">Pesquisar...</label>
+      </div>
+    </div>
+
+    <div class="BemVindo">
+      <h1>Bem-vindo ao Melodix 🎶</h1>
+      <p>Escute agora</p>
+    </div>
+
+    <div class="TopCantores">
+      <h2>Top Cantores</h2>
+    </div>
+
+    <div class="lista-cantores">
+      <!-- Swiper -->
+      <div class="swiper mySwiper teste">
+        <div class="swiper-wrapper">
+
+          <div class="swiper-slide">
+            <div class="cantor">
+              <img src="./img/brunomars.jpg" alt="brunomars">
+              <p>Bruno Mars</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/drake.jpeg.jpg" alt="Drake">
+              <p>Drake</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/the-weeknd.jpg" alt="The Weeknd">
+              <p>The Weeknd</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Rose.jpg" alt="Rosé">
+              <p>Rosé</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/post-malone.jpg" alt="Post Malone">
+              <p>Post Malone</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Adele.jpg" alt="Adele">
+              <p>Adele</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Silk sonic.avif" alt="Silk Sonic">
+              <p>Silk Sonic</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide teste2">
+            <div class="cantor">
+              <img src="./img/marilia mendonça.avif" alt="Marilia Mendonça">
+              <p>Marília Mendonça</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/justin bieber.jpg" alt="Justin Bieber">
+              <p>Justin Bieber</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/michal jackson.jpg" alt="Michael Jackson">
+              <p>Michael Jackson</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Pericles.jpeg" alt="Pericles">
+              <p>Pericles</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/anavitoria.jpeg" alt="Ana Vitória">
+              <p>Ana Vitória</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/jao.jpeg" alt="Jão">
+              <p>Jão</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/rIHANNA.jpeg" alt="Rihanna">
+              <p>Rihanna</p>
+            </div>
+          </div>
+
+          <div class="swiper-slide">
+            <div class="cantor">
+              <img src="./img/Oliviarogerio.jpeg" alt="olivia rodrigo">
+              <p>olivia rodrigo</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Gorillaz.jpeg" alt="Gorillaz">
+              <p>Gorillaz</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Racionais.jpeg" alt="Racionais">
+              <p>Racionais</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Emicida.jpeg" alt="Emicida">
+              <p>Emicida</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/Sabotage.jpeg" alt="Sabotage">
+              <p>Sabotage</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/CharlieBrownjr.jpeg" alt="Charlie Brown jr">
+              <p>Charlie Brown jr</p>
+            </div>
+            <div class="cantor">
+              <img src="./img/DV.webp" alt="Fernando">
+              <p>Fernando</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ==== Playlist abaixo ==== -->
+
+    <div class="Playlist">
+      <h2>Playlists</h2>
+    </div>
+
+    <div class="card-group">
+      <div class="card">
+        <img src="./img/Mariliamleão.jpg" class="card-img-top" alt="Playlist1">
+        <div class="card-body">
+          <h5 class="card-title">Sofrência </h5>
+          <p class="card-text">Marília Mendonça, Henrique e Juliano, Luan Santana e outros ...</p>
+          <p class="card-text"><small class="text-body-secondary">Atualizado hoje</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./img/Brunoeladygaga.jpg" class="card-img-top" alt="Playlist2">
+        <div class="card-body">
+          <h5 class="card-title">Bruninho </h5>
+          <p class="card-text">Bruno Mars, Lady Gaga, Daniel Caesar, Silk Sonic e outros ...</p>
+          <p class="card-text"><small class="text-body-secondary">Atualizado há dois dias</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./img/loveme.jpg" class="card-img-top" alt="Playlist3">
+        <div class="card-body">
+          <h5 class="card-title">Love songs</h5>
+          <p class="card-text">RealestK, Muni Long, Frank Ocean e outros ...</p>
+          <p class="card-text"><small class="text-body-secondary">Atualizado há duas semanas</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./img/Tylerflowerboy.jpg" class="card-img-top" alt="Playlist4">
+        <div class="card-body">
+          <h5 class="card-title">R&B</h5>
+          <p class="card-text">Tyler The Creator, Mac Miller, Steve Lacy, Snoh Aalegra e outros ... </p>
+          <p class="card-text"><small class="text-body-secondary">Atualizado há três semanas</small></p>
+        </div>
+      </div>
+      <div class="card">
+        <img src="./img/mais.png" class="card-img-top" alt="Playlist5">
+        <div class="card-body">
+          <h5 class="card-title">NOVA PLAYLIST</h5>
+          <p class="card-text"> Crie agora uma nova playlist, com seu gosto!</p>
+          <p class="card-text"><small class="text-body-secondary"></small></p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ===== Álbuns =====  -->
+
+    <div class="albuns">
+      <h2>Álbuns</h2>
+    </div>
+
+    <div class="Lista-album">
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Euvenciomundo.jpeg" alt="euvenciomundo">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Eu Venci o Mundo</h5>
+          <p class="album-artist" style="color:#ddd;">Veigh, Supernova Ent</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">26 de junho de 2025</p>
+        </div>
+
+      </div>
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Contradições.jpg" alt="Contradições">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Contradições</h5>
+          <p class="album-artist" style="color:#ddd;">KayBlack</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">31 de março de 2023</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/24kmagic.jpeg" alt="24K Magic">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">24K Magic</h5>
+          <p class="album-artist" style="color:#ddd;">Bruno Mars</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">18 de novembro de 2016</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Silk sonic.avif" alt="Silk Sonic">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Silk Sonic</h5>
+          <p class="album-artist" style="color:#ddd;">Bruno Mars; Anderson.Paak</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">12 de novembro de 2021</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/mansbestfriend.jpeg" alt="Man's Best Friend">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Man's Best Friend</h5>
+          <p class="album-artist" style="color:#ddd;">Sabrina Carpenter</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">29 de agosto de 2025</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Chromakopia.jpeg" alt="Chromakopia">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Chromakopia</h5>
+          <p class="album-artist" style="color:#ddd;">Tyler, the Creator</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">28 de outubro de 2024</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Demon_Days.jpg" alt="Demon Days">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Demon Days</h5>
+          <p class="album-artist" style="color:#ddd;">Gorillaz</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">11 de maio de 2005</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/hurry up tomorrow.jpeg" alt="Hurry Up Tomorrow">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Hurry Up Tomorrow</h5>
+          <p class="album-artist" style="color:#ddd;">The Weeknd</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">31 de janeiro de 2025</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Vampire.jpeg" alt="Vampire">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Vampire</h5>
+          <p class="album-artist" style="color:#ddd;">Olivia Rodrigo</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">30 de junho de 2023</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/mj.jpg" alt="Off the Wall">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Off the Wall</h5>
+          <p class="album-artist" style="color:#ddd;">Michael Jackson</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">10 de agosto de 1979</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Bk.jpeg" alt="Diamantes, lágrimas e rostos para esquecer">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">Diamantes, lágrimas e rostos para esquecer
+          </h5>
+          <p class="album-artist" style="color:#ddd;">BK'</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">28 de janeiro de 2025</p>
+        </div>
+
+      </div>
+
+      <div class="album-container">
+
+        <!-- Imagem -->
+        <div class="album-cover">
+          <img src="./img/Laurynhill.jpg" alt="The Miseducation of Lauryn Hill">
+        </div>
+        <!-- Conteúdo -->
+        <div class="album-info p-3">
+          <h5 class="album-title" style="color:#a855f7; font-weight:600;">The Miseducation of Lauryn Hill</h5>
+          <p class="album-artist" style="color:#ddd;"> Lauryn Hill</p>
+          <p class="album-date" style="color:#aaa; font-size:0.9rem;">19 de agosto de 1998</p>
+        </div>
+
+      </div>
+    </div>
+
+
+    <!-- === Gêneros === -->
+
+    <div class="generos">
+      <h2>Gêneros</h2>
+    </div>
+
+    <div class="generos-lista">
+      <div class="card text-bg-dark1">
+        <img src="./img/Hiphop.png" class="card-img" alt="Hip Hop">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Hip Hop</h5>
+          <p class="card-text1">Cultura, rima e batida que dão voz às ruas</p>
+
+        </div>
+      </div>
+
+      <div class="card text-bg-dark1">
+        <img src="./img/Kpop.png" class="card-img" alt="K-Pop">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">K-Pop</h5>
+          <p class="card-text1">Coreografias marcantes e hits que conquistaram o mundo.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/popmusic.png" class="card-img" alt="Pop">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Pop</h5>
+          <p class="card-text1">Música envolvente que nunca sai de moda.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Rock.png" class="card-img" alt="Rock">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Rock</h5>
+          <p class="card-text1">Guitarras distorcidas e energia sem limites.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Mpb.png" class="card-img" alt="MPB">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">MPB</h5>
+          <p class="card-text1"> A alma da música brasileira em cada verso.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Classic music.png" class="card-img" alt="Música Clássica">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Música Clássica</h5>
+          <p class="card-text1">Harmonia atemporal que atravessa gerações.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/jazz.png" class="card-img" alt="Jazz">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Jazz</h5>
+          <p class="card-text1">Improviso e emoção em cada nota.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Reggae.png" class="card-img" alt="Reggae">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Reggae</h5>
+          <p class="card-text1">Paz, amor e vibração positiva..</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/pagode.png" class="card-img" alt="Pagode">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Pagode</h5>
+          <p class="card-text1">Roda de samba com alegria contagiante.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Rap.png" class="card-img" alt="Rap">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Rap</h5>
+          <p class="card-text1">Versos que expressam realidades e histórias.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Trap.png" class="card-img" alt="Trap">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Trap</h5>
+          <p class="card-text1">Batidas pesadas e flow intenso.</p>
+
+        </div>
+      </div>
+      <div class="card text-bg-dark1">
+        <img src="./img/Music.png" class="card-img" alt="Todos os Gêneros">
+        <div class="card-img-overlay">
+          <h5 class="card-title1">Todos os Gêneros</h5>
+          <p class="card-text1">Uma mistura de sons para todos os gostos.</p>
+
+        </div>
+      </div>
+    </div>
+
+
+
+
+
+    <!-- ===Footer=== -->
+    <footer class="footer">
+      <div class="footer-container">
+
+        <!-- Institucional -->
+        <div class="footer-col">
+          <h3>INSTITUCIONAL</h3>
+          <ul>
+            <li><a href="#">Quem Somos</a></li>
+            <li><a href="#">Nossa Loja</a></li>
+            <li><a href="#">Trabalhe Conosco</a></li>
+          </ul>
+        </div>
+
+        <!-- Conta -->
+        <div class="footer-col">
+          <h3>CONTA</h3>
+          <ul>
+            <li><a href="#">Minha Conta</a></li>
+            <li><a href="#">Meus Pedidos</a></li>
+            <li><a href="#">Meu Carrinho</a></li>
+            <li><a href="#">Meus Favoritos</a></li>
+          </ul>
+        </div>
+
+        <!-- Atendimento -->
+        <div class="footer-col">
+          <h3>ATENDIMENTO</h3>
+          <p>Estamos à sua disposição</p>
+          <p>Email: <a href="mailto:melodix.oficial@gmail.com">melodix.oficial@gmail.com</a></p>
+          <p><a href="#">Fale Conosco</a></p>
+          <div class="social">
+            <a href="#"><img src="./img/WhatsApp.svg.webp" alt="WhatsApp"></a>
+            <a href="#"><img src="./img/insta.jpg" alt="Instagram"></a>
+            <a href="#"><img src="./img/facebook.png" alt="Facebook"></a>
+          </div>
+        </div>
+
+        <!-- Formas de pagamento -->
+        <div class="footer-col">
+          <h3>FORMAS DE PAGAMENTO</h3>
+          <div class="payments">
+            <img src="./img/visa.png" alt="Visa">
+            <img src="./img/mastercard-icone.png" alt="Mastercard">
+            <img src="./img/elo.png" alt="Elo">
+            <img src="./img/pix-icone.png" alt="Pix">
+          </div>
+        </div>
+
+        <!-- Segurança -->
+        <div class="footer-segu">
+          <h3>SEGURANÇA</h3>
+          <img src="/img/google-icone.webp" alt="Site Seguro">
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Swiper JS -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="./js/inicial.js"></script>
+</body>
+
+</html>
